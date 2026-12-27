@@ -1,5 +1,5 @@
 """
- Precedência na prática
+Questao 04 - Precedência na prática
 Leia três inteiros a, b e c. Imprima o valor de a + b * c ** 2 e 
 o valor de (a + b) * c ** 2, e depois se os dois são iguais.
 
